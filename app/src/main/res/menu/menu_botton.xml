@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_productos"
+        android:title="Productos"
+       android:icon="@drawable/baseline_home_24" />
+
+    <item
+        android:id="@+id/nav_ventas"
+        android:title="Ventas"
+       android:icon="@drawable/outline_apk_document_24" />
+
+    <item
+        android:id="@+id/nav_configuracion"
+        android:title="Configuración"
+       android:icon="@drawable/outline_image_24" />
+
+
+</menu>
